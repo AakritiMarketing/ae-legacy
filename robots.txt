@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aakritimarketing.github.io/ae-legacy/sitemap.xml
